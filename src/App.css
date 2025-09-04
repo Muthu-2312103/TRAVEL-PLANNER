@@ -1,0 +1,101 @@
+/* Center the whole app */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: white;
+  color: black; /* all text black */
+  font-family: Arial, sans-serif;
+}
+
+/* Container box */
+.container {
+  width: 800px;
+  padding: 20px;
+  text-align: center;
+  border: 2px solid black; /* black border for box */
+  background-color: white;
+}
+
+/* Title */
+h1 {
+  margin-bottom: 20px;
+  color: black; /* title also black */
+}
+
+/* Form */
+.form {
+  margin-bottom: 20px;
+}
+
+.form input {
+  padding: 8px;
+  margin: 5px;
+  border: 2px solid #000000; /* black border */
+  background: rgb(207, 29, 29);
+  color: rgb(200, 16, 16);
+}
+
+.form button {
+  padding: 8px 16px;
+  margin: 5px;
+  border: 2px solid black;
+  background: white;
+  color: black;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form button:hover {
+  background: black;
+  color: white; /* hover invert */
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  border: 2px solid rgb(0, 0, 0);
+}
+
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: center;
+  color: black;
+}
+
+th {
+  background-color: white;
+  font-weight: bold;
+}
+
+/* Action buttons */
+.action-btn {
+  border: 2px solid black;
+  background: rgb(185, 178, 178);
+  color: black;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.action-btn:hover {
+  background: black;
+  color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
